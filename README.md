@@ -27,7 +27,7 @@ I wanted to see exactly what happens when a browser talks to a web server. By fi
    ```wireshark
    http.request.method == "GET" || http.request.method == "POST"
    
-   What I Learned
+## What I Learned
 GET = fetching resources (pages, images, etc.)
 
 POST = sending data (like login info)
