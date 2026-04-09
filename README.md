@@ -26,3 +26,10 @@ I wanted to see exactly what happens when a browser talks to a web server. By fi
    In the filter bar, type:
    ```wireshark
    http.request.method == "GET" || http.request.method == "POST"
+   
+   What I Learned
+GET = fetching resources (pages, images, etc.)
+
+POST = sending data (like login info)
+
+On insecure sites, sensitive data can appear in plaintext — which is why HTTPS is so important.
